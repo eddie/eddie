@@ -16,6 +16,7 @@ I'm Eddie, a curious Software Engineer from the UK with over a decade of experie
 
   * Raw packet inspection on Linux + C with socket(AF_PACKET, SOCK_RAW..) + recvfrom
   * Homelab work: moving containers to Podman quadlets (for systemd intgration)
+  * OpenShell: leveraging openshell for local agentic sandboxing
 
 ### Recent reading
 
